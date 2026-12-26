@@ -437,7 +437,7 @@ if __name__ == "__main__":
     model_hf, tokenizer = AutoGPTModel.from_config(model_type=model_type, use_hf=True, tokenizer_type=tokenizer_type)
     ################################################################################################################
 
-    dataset = TextDataset("dataset.txt", tokenizer, max_seq_length=MAX_LEN)
+    dataset = TextDataset("data/dataset.txt", tokenizer, max_seq_length=MAX_LEN)
 
     ################################################################################################################
 

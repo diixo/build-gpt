@@ -10,7 +10,7 @@ from transformers import AutoTokenizer, GPT2TokenizerFast
 # -------------------------
 # CONFIG
 # -------------------------
-DATA_PATH = "dataset.txt"
+DATA_PATH = "data/dataset.txt"
 MY_TOK_PATH = "data/gpt-noomo-32k"
 GPT2_TOK_PATH = "data/gpt2"
 MAX_PRINT_TOKENS = 200
